@@ -2,6 +2,8 @@
 
 A package manager for the Hytale modding ecosystem. Manage plugins, asset packs, and their dependencies from the command line.
 
+![hpm CLI](CLI.png)
+
 ## Features
 
 - **Project scaffolding** — `hpm init` creates a new mod project with the correct manifest format, build files (Maven or Gradle), and a starter plugin class
